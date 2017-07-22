@@ -41,7 +41,7 @@ _Note: écriture = balise {attribut(s)}._
               * description {type}
               * resume {type} (_optionnel_)
               * tests {file}
-                  * test {id, name, resume}  [0;[
+                  * test {id, name, resume (_optionnel_)}  [0;[
 
 Valeurs possibles :
   * `<type>`
