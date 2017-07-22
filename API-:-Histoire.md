@@ -38,7 +38,7 @@ _Note: écriture = balise {attribut(s)}._
       * description {type} (_optionnel_)
       * levels
           * level {name}  [1;[
-              * description {type} (_optionnel_)
+              * description {type}
               * resume {type} (_optionnel_)
               * tests {file}
                   * test {id, name, resume}  [0;[
